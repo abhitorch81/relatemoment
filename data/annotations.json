@@ -1,0 +1,595 @@
+{
+ "_note": "Moment annotations written by Claude (a vision-capable model) after viewing one keyframe per moment (work/frames, contact sheets built by scripts/keyframes.mjs). The film has no dialogue, so these descriptions are the only text source. Time ranges come from ffmpeg scene detection (scripts/segment.mjs).",
+ "scenes": [
+  {
+   "id": "s1",
+   "title": "Dawn in the meadow",
+   "from": 0,
+   "to": 10
+  },
+  {
+   "id": "s2",
+   "title": "The bullies arrive",
+   "from": 11,
+   "to": 19
+  },
+  {
+   "id": "s3",
+   "title": "Bunny plans revenge",
+   "from": 20,
+   "to": 29
+  },
+  {
+   "id": "s4",
+   "title": "The traps are sprung",
+   "from": 30,
+   "to": 38
+  },
+  {
+   "id": "s5",
+   "title": "Payback",
+   "from": 39,
+   "to": 43
+  },
+  {
+   "id": "s6",
+   "title": "Credits and outtakes",
+   "from": 44,
+   "to": 45
+  }
+ ],
+ "entities": {
+  "Big Buck Bunny": "character",
+  "Frank": "character",
+  "Rinky": "character",
+  "Gimera": "character",
+  "Butterfly": "character",
+  "Songbird": "character",
+  "Meadow": "place",
+  "Forest": "place",
+  "Burrow": "place",
+  "Great Tree": "place",
+  "Sky": "place"
+ },
+ "moments": [
+  {
+   "idx": 0,
+   "caption": "Soft pink clouds drift over a quiet green meadow at sunrise, with pine and leafy trees on a hill.",
+   "entities": [
+    "Meadow"
+   ],
+   "objects": [
+    "Clouds",
+    "Trees"
+   ]
+  },
+  {
+   "idx": 1,
+   "caption": "A purple songbird stands on a branch, beak wide open, singing the morning in.",
+   "entities": [
+    "Songbird",
+    "Great Tree"
+   ],
+   "objects": [
+    "Branch"
+   ]
+  },
+  {
+   "idx": 2,
+   "caption": "A dark burrow entrance sits in a grassy hillside between mossy rocks.",
+   "entities": [
+    "Burrow",
+    "Meadow"
+   ],
+   "objects": [
+    "Rocks",
+    "Burrow Entrance"
+   ]
+  },
+  {
+   "idx": 3,
+   "caption": "The huge grey rabbit climbs out of his burrow into the morning light, a small furry creature beside him.",
+   "entities": [
+    "Big Buck Bunny",
+    "Burrow"
+   ],
+   "objects": [
+    "Rocks",
+    "Burrow Entrance"
+   ]
+  },
+  {
+   "idx": 4,
+   "caption": "Bunny stretches and sighs, gazing up at the pastel sky with a contented face.",
+   "entities": [
+    "Big Buck Bunny",
+    "Sky"
+   ],
+   "objects": [
+    "Clouds"
+   ]
+  },
+  {
+   "idx": 5,
+   "caption": "Extreme close-up of Bunny sniffing white daisies, eyes wide with delight.",
+   "entities": [
+    "Big Buck Bunny"
+   ],
+   "objects": [
+    "Daisies"
+   ]
+  },
+  {
+   "idx": 6,
+   "caption": "Bunny lies on his back in the grass while a pink butterfly flutters past purple wildflowers.",
+   "entities": [
+    "Big Buck Bunny",
+    "Butterfly",
+    "Meadow"
+   ],
+   "objects": [
+    "Purple Flowers"
+   ]
+  },
+  {
+   "idx": 7,
+   "caption": "Bunny stands in the open meadow, hands clasped, a small red flower and a butterfly nearby.",
+   "entities": [
+    "Big Buck Bunny",
+    "Butterfly",
+    "Meadow"
+   ],
+   "objects": [
+    "Red Flower"
+   ]
+  },
+  {
+   "idx": 8,
+   "caption": "Bunny happily bites into a red apple while a butterfly hovers in the meadow.",
+   "entities": [
+    "Big Buck Bunny",
+    "Meadow",
+    "Butterfly"
+   ],
+   "objects": [
+    "Apple"
+   ]
+  },
+  {
+   "idx": 9,
+   "caption": "Bunny looks on with a calm, pleased face as a purple butterfly glides by under pastel clouds.",
+   "entities": [
+    "Big Buck Bunny",
+    "Butterfly",
+    "Meadow"
+   ],
+   "objects": [
+    "Clouds"
+   ]
+  },
+  {
+   "idx": 10,
+   "caption": "In the distance Bunny stands in the meadow while a small dark grey chinchilla clutching a nut walks away in the foreground.",
+   "entities": [
+    "Big Buck Bunny",
+    "Gimera",
+    "Meadow",
+    "Great Tree"
+   ],
+   "objects": [
+    "Acorn"
+   ]
+  },
+  {
+   "idx": 11,
+   "caption": "Bunny stands by the big tree, startled, as Frank the flying squirrel peeks from behind the trunk and Rinky lurks above.",
+   "entities": [
+    "Big Buck Bunny",
+    "Frank",
+    "Rinky",
+    "Great Tree"
+   ],
+   "objects": []
+  },
+  {
+   "idx": 12,
+   "caption": "Rinky, the thin orange squirrel, and Gimera the chinchilla hide behind a log, Gimera holding a nut.",
+   "entities": [
+    "Rinky",
+    "Gimera",
+    "Great Tree",
+    "Meadow"
+   ],
+   "objects": [
+    "Acorn",
+    "Log"
+   ]
+  },
+  {
+   "idx": 13,
+   "caption": "Bunny stands alone and unsure in the sunny meadow, looking toward something off screen.",
+   "entities": [
+    "Big Buck Bunny",
+    "Meadow"
+   ],
+   "objects": []
+  },
+  {
+   "idx": 14,
+   "caption": "Close on Bunny's worried face, mouth open in dismay, ears drooping.",
+   "entities": [
+    "Big Buck Bunny",
+    "Meadow"
+   ],
+   "objects": []
+  },
+  {
+   "idx": 15,
+   "caption": "Frank, Rinky and Gimera huddle against the tree trunk, grinning mischievously at Bunny.",
+   "entities": [
+    "Frank",
+    "Rinky",
+    "Gimera",
+    "Great Tree"
+   ],
+   "objects": [
+    "Acorn"
+   ]
+  },
+  {
+   "idx": 16,
+   "caption": "Bunny stands sadly over a scatter of apple scraps and crushed flowers on the grass.",
+   "entities": [
+    "Big Buck Bunny",
+    "Meadow"
+   ],
+   "objects": [
+    "Apple",
+    "Flowers"
+   ]
+  },
+  {
+   "idx": 17,
+   "caption": "Bunny wrings his hands, distraught, pleading with the rodents.",
+   "entities": [
+    "Big Buck Bunny",
+    "Meadow"
+   ],
+   "objects": []
+  },
+  {
+   "idx": 18,
+   "caption": "Bunny clasps his hands to his chest in grief, ears flopped, as the clouds roll by.",
+   "entities": [
+    "Big Buck Bunny",
+    "Meadow"
+   ],
+   "objects": [
+    "Clouds"
+   ]
+  },
+  {
+   "idx": 19,
+   "caption": "Frank leers wide-eyed beside the tree while Gimera nibbles on a nut at the base.",
+   "entities": [
+    "Frank",
+    "Gimera",
+    "Great Tree"
+   ],
+   "objects": [
+    "Acorn"
+   ]
+  },
+  {
+   "idx": 20,
+   "caption": "A wide shot of the empty meadow with Bunny barely in frame at the left edge, tree trunk on the right.",
+   "entities": [
+    "Big Buck Bunny",
+    "Meadow",
+    "Great Tree"
+   ],
+   "objects": []
+  },
+  {
+   "idx": 21,
+   "caption": "Bunny's expression hardens into a fierce glare as a spiked seed pod hangs from the branch behind him.",
+   "entities": [
+    "Big Buck Bunny",
+    "Great Tree"
+   ],
+   "objects": [
+    "Spiked Fruit"
+   ]
+  },
+  {
+   "idx": 22,
+   "caption": "Bunny marches into the forest, shoulders hunched and fists clenched, with a determined look.",
+   "entities": [
+    "Big Buck Bunny",
+    "Forest"
+   ],
+   "objects": [
+    "Vines"
+   ]
+  },
+  {
+   "idx": 23,
+   "caption": "Bunny crouches among vines and rocks in the forest, tying a cord as he starts to build something.",
+   "entities": [
+    "Big Buck Bunny",
+    "Forest"
+   ],
+   "objects": [
+    "Vine Rope",
+    "Rocks"
+   ]
+  },
+  {
+   "idx": 24,
+   "caption": "Extreme close-up of Bunny gripping a leaf in his teeth as he winds a vine cord around a stick.",
+   "entities": [
+    "Big Buck Bunny",
+    "Forest"
+   ],
+   "objects": [
+    "Leaf",
+    "Vine Rope",
+    "Stick"
+   ]
+  },
+  {
+   "idx": 25,
+   "caption": "Bunny stands in a sunlit forest clearing, holding a long vine rope in his hands like a jump rope.",
+   "entities": [
+    "Big Buck Bunny",
+    "Forest"
+   ],
+   "objects": [
+    "Vine Rope"
+   ]
+  },
+  {
+   "idx": 26,
+   "caption": "Bunny proudly presents a leafy bush he has rigged, hands spread wide.",
+   "entities": [
+    "Big Buck Bunny",
+    "Forest"
+   ],
+   "objects": [
+    "Leaf Bush",
+    "Vine Rope"
+   ]
+  },
+  {
+   "idx": 27,
+   "caption": "A sleepy small squirrel lies near a grey rock in the empty sunlit meadow, far from the tree.",
+   "entities": [
+    "Rinky",
+    "Meadow",
+    "Great Tree"
+   ],
+   "objects": [
+    "Rocks"
+   ]
+  },
+  {
+   "idx": 28,
+   "caption": "Bunny grips a sharpened wooden club in the dark shade of the trees, scowling.",
+   "entities": [
+    "Big Buck Bunny",
+    "Forest"
+   ],
+   "objects": [
+    "Club",
+    "Stick"
+   ]
+  },
+  {
+   "idx": 29,
+   "caption": "Sunbeams and dust drift over the forest floor of leaves and pebbles, a hidden trap waiting.",
+   "entities": [
+    "Forest"
+   ],
+   "objects": [
+    "Pit Trap",
+    "Leaves",
+    "Rocks"
+   ]
+  },
+  {
+   "idx": 30,
+   "caption": "Frank, Rinky and Gimera walk down a forest path, Rinky holding an acorn, unaware of the hidden traps.",
+   "entities": [
+    "Frank",
+    "Rinky",
+    "Gimera",
+    "Forest"
+   ],
+   "objects": [
+    "Acorn",
+    "Pit Trap"
+   ]
+  },
+  {
+   "idx": 31,
+   "caption": "The three rodents crane their necks and look up toward the sky, startled and frightened.",
+   "entities": [
+    "Frank",
+    "Rinky",
+    "Gimera",
+    "Sky",
+    "Forest"
+   ],
+   "objects": []
+  },
+  {
+   "idx": 32,
+   "caption": "A rolling log wrapped in vines rests beside the forest path, rigged as a trap.",
+   "entities": [
+    "Forest"
+   ],
+   "objects": [
+    "Log Trap",
+    "Vine Rope",
+    "Rocks"
+   ]
+  },
+  {
+   "idx": 33,
+   "caption": "Bunny stands in the forest with a smug smile, arms folded, a thin trail of tripwire at his feet.",
+   "entities": [
+    "Big Buck Bunny",
+    "Forest"
+   ],
+   "objects": [
+    "Vine Rope",
+    "Acorn"
+   ]
+  },
+  {
+   "idx": 34,
+   "caption": "The purple songbird perches on a branch beside the huge trunk, watching the commotion below.",
+   "entities": [
+    "Songbird",
+    "Great Tree",
+    "Sky"
+   ],
+   "objects": [
+    "Branch"
+   ]
+  },
+  {
+   "idx": 35,
+   "caption": "Frank crouches on a branch against the blue sky, bug-eyed and bristling, plotting.",
+   "entities": [
+    "Frank",
+    "Great Tree",
+    "Sky"
+   ],
+   "objects": [
+    "Branch"
+   ]
+  },
+  {
+   "idx": 36,
+   "caption": "Frank launches into a glide through the open sky, arms spread like wings, eyes wild.",
+   "entities": [
+    "Frank",
+    "Sky"
+   ],
+   "objects": [
+    "Clouds"
+   ]
+  },
+  {
+   "idx": 37,
+   "caption": "Looking up through the leaves, an apple hangs from a branch while a small squirrel creeps along it.",
+   "entities": [
+    "Rinky",
+    "Great Tree",
+    "Forest"
+   ],
+   "objects": [
+    "Apple",
+    "Branch"
+   ]
+  },
+  {
+   "idx": 38,
+   "caption": "A row of sharpened wooden stakes stands in the undergrowth beneath the tree, with Frank above, bracing.",
+   "entities": [
+    "Frank",
+    "Forest",
+    "Great Tree"
+   ],
+   "objects": [
+    "Wooden Stakes",
+    "Leaves"
+   ]
+  },
+  {
+   "idx": 39,
+   "caption": "A stern, pale Bunny points sharply, standing in tall green grass, delivering payback.",
+   "entities": [
+    "Big Buck Bunny",
+    "Meadow"
+   ],
+   "objects": []
+  },
+  {
+   "idx": 40,
+   "caption": "Frank flies wide-eyed through the blue sky, tail streaming behind him.",
+   "entities": [
+    "Frank",
+    "Sky"
+   ],
+   "objects": [
+    "Leaves"
+   ]
+  },
+  {
+   "idx": 41,
+   "caption": "Frank swoops straight toward a fence of sharpened stakes as the leaves rustle behind him, eyes bulging in panic.",
+   "entities": [
+    "Frank",
+    "Great Tree",
+    "Forest"
+   ],
+   "objects": [
+    "Wooden Stakes"
+   ]
+  },
+  {
+   "idx": 42,
+   "caption": "The screen cuts to black for a beat before the final scene.",
+   "entities": [],
+   "objects": [
+    "Black Screen"
+   ]
+  },
+  {
+   "idx": 43,
+   "caption": "Back in the sunny meadow, Bunny stands smiling and content with a pink butterfly floating beside him.",
+   "entities": [
+    "Big Buck Bunny",
+    "Butterfly",
+    "Meadow",
+    "Great Tree"
+   ],
+   "objects": []
+  },
+  {
+   "idx": 44,
+   "caption": "The credits roll over a dark green rain-streaked background.",
+   "entities": [],
+   "objects": [
+    "Credits"
+   ]
+  },
+  {
+   "idx": 45,
+   "caption": "Outtake: Frank spreads his arms and glides in front of a puffy cloud while the purple songbird flies overhead.",
+   "entities": [
+    "Frank",
+    "Songbird",
+    "Sky"
+   ],
+   "objects": [
+    "Clouds"
+   ]
+  }
+ ],
+ "descriptions": {
+  "Big Buck Bunny": "giant grey rabbit, bunny, hare, the hero",
+  "Frank": "flying squirrel, squirrel, rodent, glider, bully",
+  "Rinky": "red squirrel, skinny orange squirrel, rodent, bully",
+  "Gimera": "chinchilla, small grey rodent, bully",
+  "Butterfly": "pink butterfly, flying insect",
+  "Songbird": "purple bird, singing bird",
+  "Meadow": "sunny grassy field",
+  "Forest": "dark woods with vines and trees",
+  "Burrow": "underground home, hole in a hill",
+  "Great Tree": "big old tree",
+  "Sky": "blue sky, flying, air"
+ }
+}

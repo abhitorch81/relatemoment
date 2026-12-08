@@ -1,0 +1,39 @@
+{
+  "name": "moment-graph",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "node scripts/test-db.mjs",
+    "vendor": "node scripts/vendor.mjs",
+    "predev": "npm run vendor",
+    "prebuild": "npm run vendor",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "build:graph": "node scripts/build-graph.mjs",
+    "preprocess": "bash scripts/fetch-source.sh && node scripts/segment.mjs && cp work/moments.json data/moments.json && node scripts/keyframes.mjs",
+    "postbuild": "node scripts/postbuild.mjs"
+  },
+  "keywords": [
+    "relate",
+    "graph",
+    "vector-search",
+    "webassembly",
+    "cypher",
+    "video"
+  ],
+  "license": "Apache-2.0",
+  "description": "Browser-only explorer for video moments: vector similarity + graph traversal in one Cypher query, on Relate's WebAssembly build",
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "@relate/relate-wasm": "^1.6.0",
+    "d3-force": "^3.0.1"
+  },
+  "type": "module",
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "private": "true",
+  "repository": {
+    "url": "git+https://github.com/abhitorch81/relatemoment.git"
+  }
+}

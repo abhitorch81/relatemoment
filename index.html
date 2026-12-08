@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moment Graph — explore video moments with Relate</title>
+  <meta name="description" content="A browser-only explorer for video moments: vector similarity plus graph traversal in one Cypher query, running on Relate's WebAssembly build." />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><span class="logo">◈</span> Moment Graph <small>Big Buck Bunny · powered by <a href="https://relatedb.ai" target="_blank" rel="noopener">Relate</a> WASM</small></div>
+    <div class="status" id="status" role="status"><span class="dot"></span><span id="status-text">starting engine…</span></div>
+  </header>
+
+  <main class="layout">
+    <section class="col left">
+      <div class="card player">
+        <video id="video" controls preload="metadata" playsinline></video>
+        <div class="timeline" id="timeline" aria-label="Moment timeline"></div>
+        <div class="now" id="now">–</div>
+      </div>
+
+      <div class="card">
+        <form id="search" class="search" autocomplete="off">
+          <input id="q" type="search" placeholder="Search moments by meaning, e.g. “a squirrel gliding through the sky”" aria-label="Search moments" />
+          <select id="k" aria-label="Number of results"><option>3</option><option selected>5</option><option>8</option></select>
+          <button type="submit">Search</button>
+        </form>
+        <div class="chips" id="examples"></div>
+        <div class="row">
+          <button type="button" class="link" id="toggle-query" aria-expanded="false">Show the query</button>
+          <span class="hint" id="search-meta"></span>
+        </div>
+        <div id="query-panel" class="query" hidden>
+          <p class="hint">One Cypher statement: <code>SEARCH</code> finds nearest moments by vector similarity, then the same statement traverses <code>FEATURES</code>/<code>SHOWS</code> edges to related moments.</p>
+          <pre id="query-text"></pre>
+          <pre id="query-params" class="params"></pre>
+        </div>
+        <div id="results" class="results"></div>
+      </div>
+
+      <details class="card agent" id="agent-card">
+        <summary>Agent (optional · off by default · bring your own key)</summary>
+        <p class="hint">Ask a question and Claude answers by <b>walking existing edges only</b> — fixed read-only tools, no free-form Cypher. Your key stays in this tab’s memory and is sent only to api.anthropic.com. Nothing here is needed for the demo.</p>
+        <label class="switch"><input type="checkbox" id="agent-on" /> Enable agent</label>
+        <div id="agent-body" hidden>
+          <div class="row">
+            <input id="agent-key" type="password" placeholder="Anthropic API key (sk-ant-…)" autocomplete="off" />
+            <input id="agent-model" type="text" value="claude-haiku-5-5" aria-label="Model" />
+          </div>
+          <form id="agent-form" class="search">
+            <input id="agent-q" type="text" placeholder="Who sets the traps, and where do we see them?" />
+            <button type="submit">Ask</button>
+          </form>
+          <div id="agent-log" class="log"></div>
+        </div>
+      </details>
+    </section>
+
+    <section class="col right">
+      <div class="card graph-card">
+        <div class="graph-head">
+          <strong>Graph</strong>
+          <div class="layers" id="layers"></div>
+          <button type="button" class="link" id="refit">Reset view</button>
+        </div>
+        <div class="graph-wrap">
+          <canvas id="graph"></canvas>
+          <div class="tip" id="tip" hidden></div>
+        </div>
+        <div class="legend" id="legend"></div>
+      </div>
+      <div class="card connected">
+        <div class="sel-head" id="sel-head">Click a moment (video timeline, graph or a result) to see what it connects to.</div>
+        <div id="connected"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    “Big Buck Bunny” © 2008 Blender Foundation | <a href="https://peach.blender.org" target="_blank" rel="noopener">peach.blender.org</a>, licensed
+    <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener">CC BY 3.0</a>. Moment annotations were written by Claude from keyframes. Runs entirely in your browser — no server, no API key.
+  </footer>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
