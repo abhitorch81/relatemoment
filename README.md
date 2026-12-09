@@ -39,7 +39,7 @@ Everything the demo needs ships in the repo: the video (21 MB), the graph (`publ
 
 ## How Relate is used
 
-The browser loads `graph.json` into an in-memory Relate database that lives in a module worker (`src/db/worker.js`).
+**Relate mode: in memory.** The saved graph is `public/data/graph.json` (regenerate with `npm run build:graph`); on every page load the browser seeds a fresh in-memory Relate database from it, inside a module worker (`src/db/worker.js`). Nothing is written to disk.
 
 **Schema**
 

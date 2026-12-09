@@ -11,7 +11,8 @@
     "preview": "vite preview",
     "build:graph": "node scripts/build-graph.mjs",
     "preprocess": "bash scripts/fetch-source.sh && node scripts/segment.mjs && cp work/moments.json data/moments.json && node scripts/keyframes.mjs",
-    "postbuild": "node scripts/postbuild.mjs"
+    "postbuild": "node scripts/postbuild.mjs",
+    "record-demo": "node scripts/record-demo.mjs"
   },
   "keywords": [
     "relate",
@@ -30,6 +31,7 @@
   },
   "type": "module",
   "devDependencies": {
+    "playwright-core": "^1.65.2",
     "vite": "^8.4.2"
   },
   "private": "true",
