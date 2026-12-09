@@ -110,4 +110,6 @@ The model never writes Cypher. It can call five fixed tools (`list_names`, `mome
 
 ## Demo video
 
-A script for the 2-minute demo is in [`docs/DEMO.md`](docs/DEMO.md).
+Watch the demo (under 2 minutes): https://youtu.be/TvhSppIaqt8
+
+Live app: https://abhitorch81.github.io/relatemoment/
